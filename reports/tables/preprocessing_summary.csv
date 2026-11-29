@@ -1,0 +1,6 @@
+Step,Method
+Arrival Delay,Grouped Median Imputation
+Delay Features,log1p
+Scaling,StandardScaler
+Class,Ordinal Encoding
+Nominal Variables,One Hot Encoding
