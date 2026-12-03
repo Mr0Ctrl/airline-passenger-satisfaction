@@ -1,0 +1,198 @@
+[
+  {
+    "model_name": "RandomForest",
+    "feature_set": "full",
+    "n_features": 22,
+    "accuracy": 0.964197720973206,
+    "balanced_accuracy": 0.962034992567124,
+    "precision": 0.9733345385519299,
+    "recall": 0.944312900114005,
+    "f1_score": 0.9586041128816879,
+    "roc_auc": 0.9948755421054719,
+    "confusion_matrix": [
+      [
+        14278,
+        295
+      ],
+      [
+        635,
+        10768
+      ]
+    ],
+    "train_time_sec": 13.6406229000022,
+    "predict_time_sec": 0.27996230000280775,
+    "cv_roc_auc_mean": 0.9948288962478371,
+    "cv_roc_auc_std": 0.00032180446068296695,
+    "best_params": {
+      "n_estimators": 500,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "max_features": 0.5,
+      "max_depth": null
+    }
+  },
+  {
+    "model_name": "RandomForest",
+    "feature_set": "reduced",
+    "n_features": 12,
+    "accuracy": 0.9535340314136126,
+    "balanced_accuracy": 0.9510431743121577,
+    "precision": 0.96227783822996,
+    "recall": 0.9306322897483118,
+    "f1_score": 0.9461905398778476,
+    "roc_auc": 0.9917928240854201,
+    "confusion_matrix": [
+      [
+        14157,
+        416
+      ],
+      [
+        791,
+        10612
+      ]
+    ],
+    "train_time_sec": 1.4807416000003286,
+    "predict_time_sec": 0.07853780000004917,
+    "cv_roc_auc_mean": 0.9915413675211651,
+    "cv_roc_auc_std": 0.0004380951413936382,
+    "best_params": {
+      "n_estimators": 100,
+      "min_samples_split": 5,
+      "min_samples_leaf": 4,
+      "max_features": 0.5,
+      "max_depth": 30
+    }
+  },
+  {
+    "model_name": "LightGBM",
+    "feature_set": "full",
+    "n_features": 22,
+    "accuracy": 0.9655066214967662,
+    "balanced_accuracy": 0.9633159904474486,
+    "precision": 0.9753008233058899,
+    "recall": 0.94536525475752,
+    "f1_score": 0.9600997506234414,
+    "roc_auc": 0.9957362354048422,
+    "confusion_matrix": [
+      [
+        14300,
+        273
+      ],
+      [
+        623,
+        10780
+      ]
+    ],
+    "train_time_sec": 5.101539799998136,
+    "predict_time_sec": 0.17199999999866122,
+    "cv_roc_auc_mean": 0.9956121484772569,
+    "cv_roc_auc_std": 0.0003063576576727448,
+    "best_params": {
+      "subsample": 1.0,
+      "reg_lambda": 1.0,
+      "num_leaves": 127,
+      "n_estimators": 600,
+      "min_child_samples": 100,
+      "max_depth": -1,
+      "learning_rate": 0.02,
+      "colsample_bytree": 0.6
+    }
+  },
+  {
+    "model_name": "LightGBM",
+    "feature_set": "reduced",
+    "n_features": 12,
+    "accuracy": 0.9563443178318448,
+    "balanced_accuracy": 0.9539007153015955,
+    "precision": 0.9655453803608668,
+    "recall": 0.9338770498991493,
+    "f1_score": 0.9494472182596291,
+    "roc_auc": 0.993159968623372,
+    "confusion_matrix": [
+      [
+        14193,
+        380
+      ],
+      [
+        754,
+        10649
+      ]
+    ],
+    "train_time_sec": 3.803102300000319,
+    "predict_time_sec": 0.20389139999679173,
+    "cv_roc_auc_mean": 0.9928065677443954,
+    "cv_roc_auc_std": 0.00034537247949835626,
+    "best_params": {
+      "subsample": 1.0,
+      "reg_lambda": 0.0,
+      "num_leaves": 63,
+      "n_estimators": 1000,
+      "min_child_samples": 50,
+      "max_depth": 12,
+      "learning_rate": 0.02,
+      "colsample_bytree": 1.0
+    }
+  },
+  {
+    "model_name": "CatBoost",
+    "feature_set": "full",
+    "n_features": 22,
+    "accuracy": 0.9648136741607638,
+    "balanced_accuracy": 0.9627270242447101,
+    "precision": 0.973458517649183,
+    "recall": 0.9456283434183986,
+    "f1_score": 0.9593416370106762,
+    "roc_auc": 0.9955300322425177,
+    "confusion_matrix": [
+      [
+        14279,
+        294
+      ],
+      [
+        620,
+        10783
+      ]
+    ],
+    "train_time_sec": 6.343599399999221,
+    "predict_time_sec": 0.004781700001331046,
+    "cv_roc_auc_mean": 0.9954360155953161,
+    "cv_roc_auc_std": 0.0002950168298983287,
+    "best_params": {
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 1,
+      "iterations": 500,
+      "depth": 8
+    }
+  },
+  {
+    "model_name": "CatBoost",
+    "feature_set": "reduced",
+    "n_features": 12,
+    "accuracy": 0.9564213119802895,
+    "balanced_accuracy": 0.9540742542847018,
+    "precision": 0.964793193954204,
+    "recall": 0.9348417083223713,
+    "f1_score": 0.949581329057545,
+    "roc_auc": 0.9930408298208359,
+    "confusion_matrix": [
+      [
+        14184,
+        389
+      ],
+      [
+        743,
+        10660
+      ]
+    ],
+    "train_time_sec": 5.3364252999999735,
+    "predict_time_sec": 0.004653600000892766,
+    "cv_roc_auc_mean": 0.9927797245608401,
+    "cv_roc_auc_std": 0.00041154857947434413,
+    "best_params": {
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 5,
+      "iterations": 500,
+      "depth": 8
+    }
+  }
+]
