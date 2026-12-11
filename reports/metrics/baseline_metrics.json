@@ -1,0 +1,58 @@
+[
+  {
+    "model_name": "LogisticRegression",
+    "feature_set": "full",
+    "n_features": 22,
+    "accuracy": 0.8723437018786572,
+    "balanced_accuracy": 0.868143747109351,
+    "precision": 0.8700466733778713,
+    "recall": 0.8337279663246514,
+    "f1_score": 0.851500223914017,
+    "roc_auc": 0.9269221793802745,
+    "confusion_matrix": [
+      [
+        13153,
+        1420
+      ],
+      [
+        1896,
+        9507
+      ]
+    ],
+    "train_time_sec": 0.19938769983127713,
+    "predict_time_sec": 0.002445000223815441,
+    "cv_roc_auc_mean": 0.9278327507123121,
+    "cv_roc_auc_std": 0.0017071677079663233,
+    "best_params": {
+      "C": 0.1
+    }
+  },
+  {
+    "model_name": "LogisticRegression",
+    "feature_set": "reduced",
+    "n_features": 12,
+    "accuracy": 0.8642593162919618,
+    "balanced_accuracy": 0.8601374426579822,
+    "precision": 0.8590573434223722,
+    "recall": 0.8263614838200474,
+    "f1_score": 0.84239227605936,
+    "roc_auc": 0.9196379921930806,
+    "confusion_matrix": [
+      [
+        13027,
+        1546
+      ],
+      [
+        1980,
+        9423
+      ]
+    ],
+    "train_time_sec": 0.12533489987254143,
+    "predict_time_sec": 0.00231229979544878,
+    "cv_roc_auc_mean": 0.921844802640155,
+    "cv_roc_auc_std": 0.002016916344432952,
+    "best_params": {
+      "C": 0.1
+    }
+  }
+]
